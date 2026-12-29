@@ -1,1 +1,0 @@
-import{u as o,r as a}from"./index-Da17qFJ9.js";import{e as s}from"./productsService-Cb03Xoll.js";import{a as n}from"./product-DkjB2uR0.js";const r=a([]);let t=null;function c(){return t||(t=s().then(e=>{r.value=e}).catch(()=>{t=null})),t}function f(){const{locale:e}=o();return{ensureProductNames:c,productName:u=>n(u,r.value,e.value)}}export{c as e,f as u};

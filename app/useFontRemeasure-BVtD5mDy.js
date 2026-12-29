@@ -1,1 +1,0 @@
-import{o,a2 as t,a8 as d}from"./index-Da17qFJ9.js";function s(e){const n=()=>e();o(()=>{typeof document>"u"||!document.fonts||(document.fonts.addEventListener("loadingdone",n),t(()=>document.fonts.ready.then(n)))}),d(()=>{typeof document>"u"||!document.fonts||document.fonts.removeEventListener("loadingdone",n)})}export{s as u};
