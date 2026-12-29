@@ -1,0 +1,1 @@
+import{u as e,ah as a}from"./index-Da17qFJ9.js";function s(){const{locale:t}=e();function u(r){if(!r)return"";const n=t.value;return r[n]?r[n]:a.value?r.ru||r.en||r.lt||"":r.en||r.lt||""}return{tf:u}}export{s as u};

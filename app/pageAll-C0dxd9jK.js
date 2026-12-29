@@ -1,0 +1,1 @@
+function l(t){if(!Number.isFinite(t))return 100;const e=Math.floor(t);return e<1?1:Math.min(e,100)}async function s(t,e=100){const o=l(e),n=[];let a=1;for(;;){const i=await t({page:a,pageSize:o});if(n.push(...i.items),i.items.length===0)break;const r=Number.isFinite(i.total)?i.total:n.length;if(n.length>=r)break;a+=1}return n}export{s as p};
